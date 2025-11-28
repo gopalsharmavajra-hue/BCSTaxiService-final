@@ -1,14 +1,14 @@
 import { motion } from "framer-motion";
 import { BookingForm } from "./booking-form";
 import { Button } from "@/components/ui/button";
-import { Phone, MessageCircle } from "lucide-react";
+import { Phone } from "lucide-react";
 import heroBg from "@assets/generated_images/professional_yellow_and_black_taxi_on_a_modern_highway_at_sunrise.png";
 
 export function Hero() {
   return (
-    <section id="home" className="relative min-h-[85vh] flex flex-col justify-center pb-20">
+    <section id="home" className="relative min-h-[85vh] flex flex-col justify-start lg:justify-center pb-10">
       {/* Background Image with Overlay */}
-      <div className="absolute inset-0 z-0">
+      <div className="absolute inset-0 z-0 h-[70vh] lg:h-full">
         <img 
           src={heroBg} 
           alt="BCS Services Hero" 
@@ -17,8 +17,8 @@ export function Hero() {
         <div className="absolute inset-0 bg-secondary/60 bg-gradient-to-t from-secondary via-secondary/40 to-transparent" />
       </div>
 
-      <div className="container mx-auto px-4 pt-32 pb-12 relative z-10 text-center lg:text-left">
-        <div className="max-w-3xl">
+      <div className="container mx-auto px-4 pt-32 pb-8 relative z-10 text-center">
+        <div className="max-w-4xl mx-auto">
           <motion.span 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -41,7 +41,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="text-lg md:text-xl text-gray-100 mb-8 max-w-2xl font-light"
+            className="text-lg md:text-xl text-gray-100 mb-8 max-w-2xl mx-auto font-light"
           >
             Safe • Reliable • Affordable Cab Service – 24×7 Available
             <br />
@@ -52,7 +52,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="flex flex-wrap gap-4 justify-center lg:justify-start mb-12"
+            className="flex flex-wrap gap-4 justify-center mb-8 lg:mb-12"
           >
             <Button size="lg" className="bg-primary text-secondary hover:bg-primary/90 font-bold text-lg h-14 px-8 rounded-full shadow-lg shadow-primary/20">
               Book a Taxi

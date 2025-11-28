@@ -2,7 +2,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { format } from "date-fns";
-import { Calendar as CalendarIcon, MapPin, Car, Users } from "lucide-react";
+import { Calendar as CalendarIcon, MapPin, Car, Users, Clock, ArrowRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Calendar } from "@/components/ui/calendar";
@@ -61,26 +61,28 @@ export function BookingForm() {
   }
 
   return (
-    <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 w-full max-w-4xl mx-auto relative z-10 -mt-24 md:-mt-32 border-t-4 border-primary">
-      <div className="mb-6 text-center md:text-left">
-        <h3 className="text-2xl font-bold text-secondary">Book Your Taxi</h3>
-        <p className="text-gray-500 text-sm">Get the best rates for your journey</p>
+    <div className="bg-white rounded-2xl shadow-2xl p-6 md:p-8 w-full max-w-5xl mx-auto relative z-10 mt-4 lg:-mt-24 border-t-8 border-primary">
+      <div className="mb-6 text-center border-b border-gray-100 pb-4">
+        <h3 className="text-2xl md:text-3xl font-bold text-secondary flex items-center justify-center gap-2">
+          <Car className="w-6 h-6 text-primary" /> Book Your Taxi
+        </h3>
+        <p className="text-gray-500 text-sm mt-1">Best Rates • On-Time Service • Clean Cars</p>
       </div>
       
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <form onSubmit={form.handleSubmit(onSubmit)} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-6">
           
           {/* Pickup */}
           <FormField
             control={form.control}
             name="pickup"
             render={({ field }) => (
-              <FormItem>
-                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">Pickup Location</FormLabel>
+              <FormItem className="col-span-1 sm:col-span-2 lg:col-span-2">
+                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">From</FormLabel>
                 <FormControl>
-                  <div className="relative">
-                    <MapPin className="absolute left-3 top-2.5 h-4 w-4 text-primary" />
-                    <Input placeholder="Enter pickup city/area" className="pl-9 bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary" {...field} />
+                  <div className="relative group">
+                    <MapPin className="absolute left-3 top-3 h-5 w-5 text-primary group-hover:scale-110 transition-transform" />
+                    <Input placeholder="Pickup City / Area" className="pl-10 bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary h-11" {...field} />
                   </div>
                 </FormControl>
                 <FormMessage />
@@ -93,12 +95,12 @@ export function BookingForm() {
             control={form.control}
             name="drop"
             render={({ field }) => (
-              <FormItem>
-                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">Drop Location</FormLabel>
+              <FormItem className="col-span-1 sm:col-span-2 lg:col-span-2">
+                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">To</FormLabel>
                 <FormControl>
-                  <div className="relative">
-                    <MapPin className="absolute left-3 top-2.5 h-4 w-4 text-red-500" />
-                    <Input placeholder="Enter drop city/area" className="pl-9 bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary" {...field} />
+                  <div className="relative group">
+                    <MapPin className="absolute left-3 top-3 h-5 w-5 text-red-500 group-hover:scale-110 transition-transform" />
+                    <Input placeholder="Drop City / Area" className="pl-10 bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary h-11" {...field} />
                   </div>
                 </FormControl>
                 <FormMessage />
@@ -119,16 +121,16 @@ export function BookingForm() {
                       <Button
                         variant={"outline"}
                         className={cn(
-                          "pl-3 text-left font-normal bg-gray-50 border-gray-200 hover:bg-gray-100",
+                          "pl-10 text-left font-normal bg-gray-50 border-gray-200 hover:bg-gray-100 h-11 relative w-full",
                           !field.value && "text-muted-foreground"
                         )}
                       >
+                        <CalendarIcon className="absolute left-3 top-3 h-4 w-4 text-gray-500" />
                         {field.value ? (
                           format(field.value, "PPP")
                         ) : (
                           <span>Pick a date</span>
                         )}
-                        <CalendarIcon className="ml-auto h-4 w-4 opacity-50" />
                       </Button>
                     </FormControl>
                   </PopoverTrigger>
@@ -155,9 +157,12 @@ export function BookingForm() {
             name="time"
             render={({ field }) => (
               <FormItem>
-                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">Pickup Time</FormLabel>
+                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">Time</FormLabel>
                 <FormControl>
-                  <Input type="time" className="bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary" {...field} />
+                  <div className="relative">
+                     <Clock className="absolute left-3 top-3 h-4 w-4 text-gray-500" />
+                    <Input type="time" className="pl-10 bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary h-11" {...field} />
+                  </div>
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -170,20 +175,20 @@ export function BookingForm() {
             name="vehicle"
             render={({ field }) => (
               <FormItem>
-                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">Vehicle Type</FormLabel>
+                <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">Vehicle</FormLabel>
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
-                    <SelectTrigger className="bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary">
+                    <SelectTrigger className="bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary h-11">
                       <div className="flex items-center gap-2">
                         <Car className="w-4 h-4 text-gray-500" />
-                        <SelectValue placeholder="Select Car" />
+                        <SelectValue placeholder="Select Type" />
                       </div>
                     </SelectTrigger>
                   </FormControl>
                   <SelectContent>
-                    <SelectItem value="sedan">Sedan (Swift Dzire/Etios)</SelectItem>
-                    <SelectItem value="suv">SUV (Innova/Ertiga)</SelectItem>
-                    <SelectItem value="premium">Premium (Innova Crysta)</SelectItem>
+                    <SelectItem value="sedan">Sedan</SelectItem>
+                    <SelectItem value="suv">SUV</SelectItem>
+                    <SelectItem value="premium">Premium</SelectItem>
                   </SelectContent>
                 </Select>
                 <FormMessage />
@@ -200,7 +205,7 @@ export function BookingForm() {
                 <FormLabel className="text-xs font-bold text-gray-500 uppercase tracking-wider">Passengers</FormLabel>
                 <Select onValueChange={field.onChange} defaultValue={field.value}>
                   <FormControl>
-                    <SelectTrigger className="bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary">
+                    <SelectTrigger className="bg-gray-50 border-gray-200 focus:border-primary focus:ring-primary h-11">
                       <div className="flex items-center gap-2">
                         <Users className="w-4 h-4 text-gray-500" />
                         <SelectValue placeholder="Count" />
@@ -210,7 +215,7 @@ export function BookingForm() {
                   <SelectContent>
                     {[1, 2, 3, 4, 5, 6, 7].map((num) => (
                       <SelectItem key={num} value={num.toString()}>
-                        {num} Person{num > 1 ? 's' : ''}
+                        {num} {num === 1 ? 'Person' : 'People'}
                       </SelectItem>
                     ))}
                   </SelectContent>
@@ -220,9 +225,9 @@ export function BookingForm() {
             )}
           />
 
-          <div className="lg:col-span-3 mt-4">
-            <Button type="submit" className="w-full bg-primary text-secondary font-bold text-lg hover:bg-primary/90 h-12 shadow-lg shadow-primary/20">
-              Book Now
+          <div className="col-span-1 sm:col-span-2 lg:col-span-4 mt-2">
+            <Button type="submit" className="w-full bg-primary text-secondary font-bold text-lg hover:bg-primary/90 h-14 shadow-xl shadow-primary/20 rounded-xl flex items-center justify-center gap-2 group">
+              Book Your Ride Now <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>
         </form>
