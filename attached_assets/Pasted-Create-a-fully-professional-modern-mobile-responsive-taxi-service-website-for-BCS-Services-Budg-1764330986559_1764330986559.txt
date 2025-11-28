@@ -1,0 +1,261 @@
+Create a fully professional, modern, mobile-responsive taxi service website for “BCS Services – Budget Cab Services”.
+Use the primary color #f0c300 and secondary color #130951.
+Use clean modern UI, bold headings, rounded cards, subtle shadows, and premium typography.
+The design style should match the reference website shown in the screenshot I uploaded, with improved UX and visual consistency.
+Include a floating WhatsApp icon on all pages.
+Make the website fully SEO-optimized, fast-loading, and mobile-first.
+
+✨ Website Name: BCS Services – Budget Cab Services
+
+Use the business details from the documents I provided.
+(Ref: Budget Cab Services project report & detailed profile summary)
+
+🎨 Branding Requirements
+
+Primary Color: #f0c300
+
+Secondary Color: #130951
+
+Accent Color Suggestions:
+
+Pure white #ffffff
+
+Charcoal black #0f0f0f
+
+Soft gray #f5f5f7
+
+Gradient Suggestion:
+
+linear-gradient(135deg, #f0c300, #130951)
+
+Use this in hero backgrounds, CTA blocks, buttons, or highlights.
+
+📌 Pages / Sections Required
+1️⃣ Header
+
+Logo (text logo: BCS Services)
+
+Navigation: Home | About | Smart Packages | Airport Pickup & Drop | Routes | Cars | Contact
+
+Sticky header
+
+Call button + WhatsApp icon
+
+2️⃣ Hero Section
+
+Large full-width slider or banner
+
+Background image of cab / city travel
+
+Big heading:
+“Welcome to BCS Services – Your Trusted Taxi Partner in Maharashtra”
+
+Subtext:
+“Safe • Reliable • Affordable Cab Service – 24×7 Available”
+
+Buttons:
+
+Book a Taxi
+
+Call / WhatsApp
+
+3️⃣ Online Booking Form
+
+Exactly like the reference screenshot but redesigned in BCS colors.
+Fields:
+
+Pickup Location
+
+Drop Location
+
+Date
+
+Time
+
+Vehicle Type
+
+Number of Passengers
+
+Submit (Book Now Button)
+
+4️⃣ About Section
+
+Use content from uploaded files (Overview + Why Choose Us).
+Example points:
+
+On-time pickup guarantee
+
+Clean & comfortable cars
+
+Trained drivers
+
+Affordable fixed prices
+
+24×7 availability
+
+5️⃣ Smart Packages Section (NEW)
+
+Create premium-looking cards for packages such as:
+
+Nashik → Mumbai Package
+
+Nashik → Pune Package
+
+Nashik → Trimbakeshwar Package
+
+Nashik → Shirdi Package
+
+Mumbai → Trimbakeshwar Package
+
+Special Darshan Packages
+
+1-Day / 2-Day Travel Packages
+
+Each card must show:
+
+Image
+
+Title
+
+Short description
+
+Starting price
+
+Book Now button
+
+6️⃣ Airport Pickup & Dropping Section
+
+Design a highlighted section with blue-yellow gradient.
+Content:
+
+Mumbai Airport Pickup & Drop
+
+Pune Airport Pickup & Drop
+
+On-time guarantee
+
+Fixed rates
+
+Professional drivers
+
+24×7 availability
+
+Quick booking buttons
+
+7️⃣ Top Routes Section
+
+Use data from the uploaded files including:
+
+Nashik ⇆ Mumbai
+
+Nashik ⇆ Pune
+
+Nashik ⇆ Shirdi
+
+Nashik ⇆ Trimbakeshwar
+
+Mumbai ⇆ Trimbakeshwar
+
+Each should have a card with image + short description.
+
+8️⃣ Why Choose BCS Services
+
+Use the combined points from docs.
+Make an attractive info-graphic style grid.
+
+9️⃣ Customer Reviews Section
+
+Use 4–6 testimonials from the files.
+
+🔟 Car Fleet Section (Choose Your Car to Ride)
+
+Show cards for:
+
+Sedan
+
+SUV
+
+Ertiga
+
+Premium Cars
+
+Each card includes:
+
+Car image
+
+Name
+
+Rate per km
+
+Minimum fare
+
+Book Now button
+
+1️⃣1️⃣ App Section (Optional UI – Like Screenshot)
+
+Show an app mockup + CTA to call/WhatsApp.
+
+1️⃣2️⃣ Contact Section
+
+Include:
+
+Address
+
+Phone
+
+Email
+
+Quick contact form
+
+1️⃣3️⃣ Footer
+
+About info
+
+Quick links
+
+Top routes list
+
+Social icons
+
+24×7 support information
+
+📱 Mobile Responsiveness
+
+All sections must scale beautifully on mobile
+
+Sticky bottom “Call Now” and “WhatsApp” buttons
+
+Cards must stack properly
+
+Booking form mobile-friendly
+
+📈 SEO Requirements
+
+SEO-optimized headings (H1–H2–H3)
+
+Meta title + description
+
+Schema markup for Local Business
+
+Fast loading images
+
+Lazy loading for images
+
+ALT tags for all images
+
+URL-friendly routing
+
+💬 Floating WhatsApp Button
+
+Appears on all pages
+
+Fixed bottom-right
+
+Opens chat on click
+
+WhatsApp text:
+“Hi, I want to book a taxi with BCS Services.”
+
+✨ Final Output
+
+Generate a complete fully functional website matching this structure with modern UI, correct spacing, elegant typography, and brand colors.
