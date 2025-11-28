@@ -8,7 +8,7 @@ import { TopRoutes } from "@/components/home/top-routes";
 import { WhyChooseUs } from "@/components/home/why-choose-us";
 import { Testimonials } from "@/components/home/testimonials";
 import { Fleet } from "@/components/home/fleet";
-import { AppDownload } from "@/components/home/app-download";
+// import { AppDownload } from "@/components/home/app-download";
 import { Contact } from "@/components/home/contact";
 import { FloatingWhatsApp } from "@/components/ui/floating-whatsapp";
 
@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground font-sans overflow-x-hidden">
       <Header />
-      
+
       <main>
         <Hero />
         <About />
@@ -26,10 +26,10 @@ export default function Home() {
         <WhyChooseUs />
         <Testimonials />
         <Fleet />
-        <AppDownload />
+        {/* <AppDownload /> */}
         <Contact />
       </main>
-      
+
       <Footer />
       <FloatingWhatsApp />
     </div>
