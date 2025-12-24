@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
 const navItems = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Smart Packages", href: "#packages" },
-  { label: "Airport Services", href: "#airport" },
-  { label: "Routes", href: "#routes" },
-  { label: "Cars", href: "#fleet" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Smart Packages", href: "/packages" },
+  { label: "Airport Services", href: "/airport-services" },
+  { label: "Routes", href: "/routes" },
+  { label: "Cars", href: "/cars" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function Header() {
@@ -25,19 +25,12 @@ export function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToSection = (id: string) => {
-    const element = document.querySelector(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
           ? "bg-white/95 backdrop-blur-sm shadow-md py-3"
-          : "bg-transparent py-5"
+          : "bg-black/20 backdrop-blur-sm py-5"
       }`}
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
@@ -52,15 +45,15 @@ export function Header() {
         {/* Desktop Nav */}
         <nav className="hidden lg:flex items-center gap-8">
           {navItems.map((item) => (
-            <button
+            <Link
               key={item.label}
-              onClick={() => scrollToSection(item.href)}
+              href={item.href}
               className={`text-sm font-medium transition-colors hover:text-primary ${
                 isScrolled ? "text-gray-700" : "text-white/90 hover:text-white"
               }`}
             >
               {item.label}
-            </button>
+            </Link>
           ))}
         </nav>
 
@@ -97,13 +90,13 @@ export function Header() {
               <div className="flex flex-col gap-6 mt-10">
                 <nav className="flex flex-col gap-4">
                   {navItems.map((item) => (
-                    <button
+                    <Link
                       key={item.label}
-                      onClick={() => scrollToSection(item.href)}
+                      href={item.href}
                       className="text-lg font-medium text-left hover:text-primary transition-colors"
                     >
                       {item.label}
-                    </button>
+                    </Link>
                   ))}
                 </nav>
                 <div className="flex flex-col gap-3 mt-4">

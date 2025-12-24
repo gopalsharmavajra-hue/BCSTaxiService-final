@@ -52,44 +52,44 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <a
-                  href="#home"
+                <Link
+                  href="/"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#about"
+                <Link
+                  href="/about"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   About Us
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#packages"
+                <Link
+                  href="/packages"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Smart Packages
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#fleet"
+                <Link
+                  href="/cars"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Car Fleet
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#contact"
+                <Link
+                  href="/contact"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Contact Us
-                </a>
+                </Link>
               </li>
               <li>
                 <a
@@ -109,44 +109,44 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <a
-                  href="#routes"
+                <Link
+                  href="/routes"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Nashik to Mumbai
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#routes"
+                <Link
+                  href="/routes"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Nashik to Pune
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#routes"
+                <Link
+                  href="/routes"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Nashik to Shirdi
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#routes"
+                <Link
+                  href="/routes"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Mumbai to Trimbakeshwar
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#routes"
+                <Link
+                  href="/routes"
                   className="text-gray-300 hover:text-primary transition-colors"
                 >
                   Nashik to Trimbakeshwar
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
