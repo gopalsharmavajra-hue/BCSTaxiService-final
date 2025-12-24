@@ -1,3 +1,4 @@
+import FloatingWhatsApp from "@/components/ui/floating-whatsapp";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -312,7 +313,7 @@ export function BookingForm() {
               type="submit"
               className="w-full bg-primary text-secondary font-bold text-lg hover:bg-primary/90 h-14 shadow-xl shadow-primary/20 rounded-xl flex items-center justify-center gap-2 group transition-all hover:scale-[1.01]"
             >
-              Book Your Ride Now{" "}
+              Book Your Ride Now{""}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>

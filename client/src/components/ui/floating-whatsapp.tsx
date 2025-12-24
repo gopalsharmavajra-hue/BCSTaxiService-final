@@ -2,8 +2,10 @@ import { MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
 
 export function FloatingWhatsApp() {
-  const phoneNumber = "911234567890"; // Replace with actual number
-  const message = encodeURIComponent("Hi, I want to book a taxi with BCS Services.");
+  const phoneNumber = "+919993663668"; // Replace with actual number
+  const message = encodeURIComponent(
+    "Hi, I want to book a taxi with BCS Services.",
+  );
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
 
   return (
