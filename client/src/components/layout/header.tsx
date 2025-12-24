@@ -56,7 +56,7 @@ export function Header() {
               key={item.label}
               href={item.href}
               className={`text-md font-medium transition-colors hover:text-primary ${
-                isScrolled ? "text-black" : "text-black hover:text-white"
+                isScrolled ? "text-black" : "text-black hover:text-primary"
               }`}
             >
               {item.label}
@@ -70,7 +70,7 @@ export function Header() {
             variant="default"
             size="sm"
             className="gap-2 bg-primary text-secondary hover:bg-primary/90 font-bold"
-            onClick={() => window.open("tel:+911234567890")}
+            onClick={() => window.open("tel: +918975900092")}
           >
             <Phone className="w-4 h-4" /> Call Now
           </Button>
@@ -82,7 +82,7 @@ export function Header() {
             size="icon"
             variant="ghost"
             className={`lg:hidden ${isScrolled ? "text-secondary" : "text-white"}`}
-            onClick={() => window.open("tel:+911234567890")}
+            onClick={() => window.open("tel: +918975900092")}
           >
             <Phone className="w-5 h-5" />
           </Button>

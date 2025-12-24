@@ -10,6 +10,7 @@ import AirportServicesPage from "@/pages/airport-services";
 import RoutesPage from "@/pages/routes";
 import CarsPage from "@/pages/cars";
 import ContactPage from "@/pages/contact";
+import BlogPost from "@/pages/blog-post";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -22,6 +23,7 @@ function Router() {
       <Route path="/routes" component={RoutesPage} />
       <Route path="/cars" component={CarsPage} />
       <Route path="/contact" component={ContactPage} />
+      <Route path="/blog/:id" component={BlogPost} />
       <Route component={NotFound} />
     </Switch>
   );

@@ -8,6 +8,7 @@ import { TopRoutes } from "@/components/home/top-routes";
 import { WhyChooseUs } from "@/components/home/why-choose-us";
 import { Testimonials } from "@/components/home/testimonials";
 import { Fleet } from "@/components/home/fleet";
+import { BlogSection } from "@/components/home/blog-section";
 // import { AppDownload } from "@/components/home/app-download";
 import { Contact } from "@/components/home/contact";
 import { FloatingWhatsApp } from "@/components/ui/floating-whatsapp";
@@ -26,6 +27,7 @@ export default function Home() {
         <WhyChooseUs />
         <Testimonials />
         <Fleet />
+        <BlogSection />
         {/* <AppDownload /> */}
         <Contact />
       </main>

@@ -30,13 +30,13 @@ export function Footer() {
             </p>
             <div className="flex gap-4">
               <a
-                href="#"
+                href="https://www.facebook.com/bcsbudgetcabsservices/"
                 className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-secondary transition-colors"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/bcs_budgetcabsservices/"
                 className="bg-white/10 p-2 rounded-full hover:bg-primary hover:text-secondary transition-colors"
               >
                 <Instagram className="w-5 h-5" />
@@ -162,16 +162,19 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-1" />
                 <span className="text-gray-300 text-sm">
-                  Shop No 1, BCS Tower, Near CBS, Nashik, Maharashtra - 422001
+                  R-2, 'D'wing, 16, PLOT NO 175, near POONAM NAGAR, MAZAS VILG,
+                  Andheri East, Mumbai, Maharashtra 400093
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
                 <a
-                  href="tel:+911234567890"
+                  href="tel:+918975900092
+
+                 "
                   className="text-gray-300 hover:text-primary text-sm"
                 >
-                  +91 12345 67890
+                  +918975900092
                 </a>
               </li>
               <li className="flex items-center gap-3">
@@ -191,6 +194,7 @@ export function Footer() {
           <p>
             &copy; {new Date().getFullYear()} BCS Services. All rights reserved.
           </p>
+          <p>Made with ❤️ By UDM Techno</p>
         </div>
       </div>
     </footer>

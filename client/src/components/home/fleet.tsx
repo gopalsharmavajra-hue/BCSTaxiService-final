@@ -144,8 +144,19 @@ export function Fleet() {
                         </div>
                       </div>
 
-                      <Button className="w-full bg-primary text-secondary font-bold hover:bg-white text-lg h-12">
-                        Book {car.name} Now
+                      <Button
+                        asChild
+                        className="w-full bg-primary text-secondary font-bold hover:bg-white text-lg h-12"
+                      >
+                        <a
+                          href={`https://wa.me/918975900092?text=${encodeURIComponent(
+                            `Hello, I want to book the ${car.name}`,
+                          )}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Book {car.name} Now
+                        </a>
                       </Button>
                     </div>
                   </div>

@@ -20,10 +20,17 @@ export function TopRoutes() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-end mb-12">
           <div className="text-left">
-            <span className="text-primary font-bold uppercase tracking-widest text-sm">Destinations</span>
-            <h2 className="text-3xl md:text-4xl font-heading font-bold text-secondary mt-2">Popular Routes</h2>
+            <span className="text-primary font-bold uppercase tracking-widest text-sm">
+              Destinations
+            </span>
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-secondary mt-2">
+              Popular Routes
+            </h2>
           </div>
-          <Button variant="link" className="text-secondary font-bold mt-4 md:mt-0 hover:text-primary">
+          <Button
+            variant="link"
+            className="text-secondary font-bold mt-4 md:mt-0 hover:text-primary"
+          >
             View All Routes <ArrowRight className="w-4 h-4 ml-2" />
           </Button>
         </div>
@@ -39,26 +46,40 @@ export function TopRoutes() {
               className="group relative h-80 rounded-2xl overflow-hidden cursor-pointer shadow-md hover:shadow-xl transition-all"
             >
               <div className="absolute inset-0">
-                <img 
-                  src={route.img} 
-                  alt={`${route.from} to ${route.to}`} 
+                <img
+                  src={route.img}
+                  alt={`${route.from} to ${route.to}`}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-secondary/40 group-hover:bg-secondary/30 transition-colors" />
                 <div className="absolute inset-0 bg-gradient-to-t from-secondary via-transparent to-transparent opacity-90" />
               </div>
-              
+
               <div className="absolute bottom-0 left-0 p-6 w-full">
                 <div className="flex items-center gap-2 text-primary text-xs font-bold uppercase tracking-wider mb-2">
                   <MapPin className="w-3 h-3" /> Popular Route
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-1">{route.to}</h3>
+                <h3 className="text-2xl font-bold text-white mb-1">
+                  {route.to}
+                </h3>
                 <p className="text-gray-300 text-sm flex items-center gap-2 group-hover:text-white transition-colors">
                   From {route.from} <ArrowRight className="w-3 h-3" />
                 </p>
                 <div className="mt-4 transform translate-y-8 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-                  <Button size="sm" className="w-full bg-primary text-secondary font-bold hover:bg-white">Book Now</Button>
+                  <Button
+                    asChild
+                    size="sm"
+                    className="w-full bg-primary text-secondary font-bold hover:bg-white"
+                  >
+                    <a
+                      href="https://wa.me/918975900092?text=Hello%20I%20want%20to%20book%20now"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Book Now
+                    </a>
+                  </Button>
                 </div>
               </div>
             </motion.div>
