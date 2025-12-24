@@ -261,9 +261,27 @@ export function BookingForm() {
                       </SelectTrigger>
                     </FormControl>
                     <SelectContent>
-                      <SelectItem value="sedan">Sedan</SelectItem>
-                      <SelectItem value="suv">SUV</SelectItem>
-                      <SelectItem value="premium">Premium</SelectItem>
+                      <SelectItem value="swift dzire">Swift Dzire</SelectItem>
+                      <SelectItem value="toyota etios">Toyota Etios</SelectItem>
+                      <SelectItem value="honda city ">Honda City </SelectItem>
+                      <SelectItem value="maruti ertiga ">
+                        Maruti Ertiga{" "}
+                      </SelectItem>
+                      <SelectItem value="innova crysta ">
+                        Innova Crysta{" "}
+                      </SelectItem>
+                      <SelectItem value="innova hycross  ">
+                        Innova Hycross{" "}
+                      </SelectItem>
+                      <SelectItem value="force urbania">
+                        Force Urbania(16+1 Seater){" "}
+                      </SelectItem>
+                      <SelectItem value="tata winger">
+                        Tata Winger (10 Seater)
+                      </SelectItem>
+                      <SelectItem value="force urbania">
+                        Tata Winger (13 Seater)
+                      </SelectItem>
                     </SelectContent>
                   </Select>
                   <FormMessage />

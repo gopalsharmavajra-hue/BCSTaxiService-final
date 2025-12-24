@@ -17,11 +17,11 @@ export function Footer() {
           {/* Brand Info */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <img src={logoImg} alt="BCS Services Logo" className="h-16 w-auto bg-white rounded-full p-1" />
-              <div>
-                <span className="block text-xl font-bold text-white">BCS</span>
-                <span className="block text-lg font-medium text-white/90">Services</span>
-              </div>
+              <img
+                src={logoImg}
+                alt="BCS Services Logo"
+                className="h-16 w-auto bg-white p-0.5"
+              />
             </div>
             <p className="text-gray-300 text-sm leading-relaxed mb-6">
               Your trusted taxi partner in Maharashtra. We provide safe,

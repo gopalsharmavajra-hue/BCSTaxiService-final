@@ -30,22 +30,22 @@ export function Header() {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
-          ? "bg-white/95 text-black backdrop-blur-sm shadow-md py-3"
-          : "bg-white/95 text-black backdrop-blur-sm py-3"
+          ? "bg-white/95 text-black backdrop-blur-sm shadow-md py-1"
+          : "bg-white/95 text-black backdrop-blur-sm py-1"
       }`}
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         {/* Logo */}
         <div className="flex items-center">
-          <Link
-            href="/"
-            className="flex items-center gap-2"
-          >
-            <img src={logoImg} alt="BCS Services Logo" className="h-12 w-auto" />
-            <div className={`flex flex-col ${isScrolled ? "text-secondary" : "text-white"}`}>
-                <span className={`text-xl font-bold font-heading tracking-tight leading-none ${isScrolled ? "text-secondary" : "text-white drop-shadow-md"}`}>BCS</span>
-                <span className={`text-sm font-medium tracking-wide leading-none ${isScrolled ? "text-secondary" : "text-white drop-shadow-md"}`}>Services</span>
-            </div>
+          <Link href="/" className="flex items-center gap-2">
+            <img
+              src={logoImg}
+              alt="BCS Services Logo"
+              className="h-14 w-auto"
+            />
+            <div
+              className={`flex flex-col ${isScrolled ? "text-secondary" : "text-white"}`}
+            ></div>
           </Link>
         </div>
 
