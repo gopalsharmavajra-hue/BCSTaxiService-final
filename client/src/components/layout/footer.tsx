@@ -7,6 +7,7 @@ import {
   Mail,
 } from "lucide-react";
 import { Link } from "wouter";
+import logoImg from "@assets/BCS_logo_navi_blue_(2)_1766577120044.png";
 
 export function Footer() {
   return (
@@ -15,11 +16,12 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Info */}
           <div>
-            <div className="flex items-center gap-2 mb-6">
-              <span className="bg-primary text-secondary px-2 py-1 rounded-md text-xl font-bold">
-                BCS
-              </span>
-              <span className="text-xl font-bold">Services</span>
+            <div className="flex items-center gap-3 mb-6">
+              <img src={logoImg} alt="BCS Services Logo" className="h-16 w-auto bg-white rounded-full p-1" />
+              <div>
+                <span className="block text-xl font-bold text-white">BCS</span>
+                <span className="block text-lg font-medium text-white/90">Services</span>
+              </div>
             </div>
             <p className="text-gray-300 text-sm leading-relaxed mb-6">
               Your trusted taxi partner in Maharashtra. We provide safe,
